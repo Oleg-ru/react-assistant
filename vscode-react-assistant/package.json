@@ -1,0 +1,47 @@
+{
+    "name": "react-app-assistant",
+    "displayName": "React App Assistant",
+    "version": "1.0.0",
+    "main": "extension.js",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "contributes": {
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "react-app-assistant",
+                    "title": "React App",
+                    "icon": "$(rocket)"
+                }
+            ]
+        },
+        "views": {
+            "react-app-assistant": [
+                {
+                    "id": "react-app-view",
+                    "name": "My React App",
+                    "type": "webview"
+                }
+            ]
+        },
+        "commands": [
+            {
+                "command": "react-app.sendCode",
+                "title": "Send Code to React App",
+                "category": "React App"
+            }
+        ],
+        "menus": {
+            "editor/context": [
+                {
+                    "command": "react-app.sendCode",
+                    "group": "navigation"
+                }
+            ]
+        }
+    }
+}
