@@ -1,4 +1,6 @@
-# Приложение внутри VcCode
+# WebView Panel on React for VS Code API
+Запуск приложения React в среде VS Code
+
 Для запуска:
 1) npm run build приложения реакт
 2) скопировать dist в vscode-react-assistant
